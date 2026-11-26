@@ -1,0 +1,22 @@
+# Python environment
+.venv/
+__pycache__/
+*.py[cod]
+
+# Dataset
+data/
+datasets/
+
+# Model weights
+*.pt
+
+# Training outputs
+runs/
+wandb/
+
+# macOS
+.DS_Store
+
+# Secrets
+.env
+.kaggle/
